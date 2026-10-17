@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-f444821570.wif-tech.cn/sitemap.xml
